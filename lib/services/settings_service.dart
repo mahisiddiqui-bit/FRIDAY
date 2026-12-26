@@ -31,9 +31,7 @@ class SettingsService extends ChangeNotifier {
 
   /// Encrypted storage (Android Keystore) for secrets: the AI provider key
   /// and the Telegram bot token. Everything else stays in SharedPreferences.
-  static const FlutterSecureStorage _secure = FlutterSecureStorage(
-    aOptions: AndroidOptions(encryptedSharedPreferences: true),
-  );
+    static const FlutterSecureStorage _secure = FlutterSecureStorage();
   String _apiKey = '';
   String _telegramToken = '';
 
